@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct swiftui_async_await_pocApp: App {
+struct ApiCallsPOCApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            UserView()
         }
     }
 }
